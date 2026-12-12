@@ -1,4 +1,4 @@
-#include "Guerriero.h"
+#include "../Headers/Guerriero.h"
 #include <iostream>
 #include <algorithm>
 

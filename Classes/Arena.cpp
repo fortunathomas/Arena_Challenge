@@ -1,4 +1,4 @@
-#include "Arena.h"
+#include "../Headers/Arena.h"
 #include <iostream>
 
 Arena::Arena() {}
@@ -6,6 +6,11 @@ Arena::Arena() {}
 Arena::~Arena() {
     // FIXME: Issue #4 - Implementare la deallocazione della memoria
     // TODO: Iterare su combattenti, fare delete di ogni puntatore e svuotare il vector
+    for (Gladiatore *g : combattenti) {
+        delete g;
+    }
+    combattenti.clear();
+    
     std::cout << "[DEBUG] Distruttore Arena chiamato." << std::endl;
 }
 

@@ -12,7 +12,7 @@ public:
     ~Guerriero();
 
     // Override dei metodi
-    void attacca(Gladiatore& bersaglio) override; // Uso il riferimento corretto qui per mostrare come dovrebbe essere
+    void attacca(Gladiatore& bersaglio); // Uso il riferimento corretto qui per mostrare come dovrebbe essere
     void subisciDanno(int danno) override;
 };
 

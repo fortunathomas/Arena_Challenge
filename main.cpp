@@ -1,9 +1,9 @@
 #include <iostream>
 #include <ctime>
 #include <cstdlib>
-#include "Arena.h"
-#include "Guerriero.h"
-#include "Mago.h"
+#include "Headers/Guerriero.h"
+#include "Headers/Arena.h"
+#include "Headers/Mago.h"
 
 int main() {
     // Inizializzazione seed per i numeri casuali

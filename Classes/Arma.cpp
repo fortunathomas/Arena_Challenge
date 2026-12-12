@@ -1,4 +1,4 @@
-#include "Arma.h"
+#include "../Headers/Arma.h"
 #include <cstdlib>
 
 Arma::Arma(std::string nome, int dannoBase, int bonusCritico) 

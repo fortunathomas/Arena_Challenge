@@ -10,7 +10,6 @@ private:
 
 public:
     Arena();
-    // FIXME: Issue #4 - Il distruttore deve deallocare i gladiatori
     ~Arena();
 
     void aggiungiGladiatore(Gladiatore* g);
